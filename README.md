@@ -4,7 +4,9 @@
 
 在线访问：https://therookiegit.github.io/paopao-recipe-book/
 
-- 「↻ 刷新解锁」：选择世界存档（`%USERPROFILE%\AppData\LocalLow\ArtDock\PaoPao\Data\Worlds` 里名字很长的 `.data` 文件），读取最新的已解锁食谱。
-- 收藏和刷新后的解锁状态只保存在当前浏览器里。
+- 「↻ 刷新存档」：选择世界存档（`%USERPROFILE%\AppData\LocalLow\ArtDock\PaoPao\Data\Worlds` 里名字很长的 `.data` 文件），读取最新的已解锁食谱和材料库存。
+- 「🧺 材料」：看每种材料有多少、用在哪些菜里，可以只算某个玩家的背包或共享仓库；点一种材料就筛出用到它的菜。
+- 「能做」标签页和「能做份数」排序：按现有材料，每道菜还能做几份、缺哪几样。
+- 收藏、刷新后的解锁状态和材料只保存在当前浏览器里。
 
 图片素材来自游戏本身，版权归原开发商所有，本页面仅作玩家参考。
